@@ -1,0 +1,120 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;600;700&display=swap');
+
+:root {
+  --green-dark: #2d5a1b;
+  --green-mid: #4a8c2a;
+  --green-light: #6db33f;
+  --gold: #c8922a;
+  --gold-light: #e8b84b;
+  --earth: #8b4513;
+  --cream: #faf7f0;
+  --white: #ffffff;
+  --gray-light: #f4f4f4;
+  --gray-mid: #888888;
+  --gray-dark: #333333;
+  --shadow: 0 0.25rem 1.5rem rgba(0,0,0,0.10);
+  --shadow-lg: 0 0.5rem 2.5rem rgba(0,0,0,0.16);
+  --radius: 0.75rem;
+  --radius-lg: 1.25rem;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  color: var(--gray-dark);
+  background: var(--white);
+  overflow-x: hidden;
+}
+
+h1, h2, h3 {
+  font-family: 'Playfair Display', serif;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+img {
+  max-width: 100%;
+}
+
+.container {
+  max-width: 75rem;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+.section-label {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--green-mid);
+  margin-bottom: 0.75rem;
+}
+
+.section-title {
+  font-size: clamp(1.8rem, 4vw, 2.8rem);
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--green-dark);
+  margin-bottom: 1rem;
+}
+
+.section-subtitle {
+  font-size: 1rem;
+  color: var(--gray-mid);
+  line-height: 1.7;
+  max-width: 37.5rem;
+}
+
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: linear-gradient(135deg, var(--green-mid), var(--green-dark));
+  color: var(--white);
+  padding: 0.875rem 2rem;
+  border-radius: 3.125rem;
+  font-weight: 600;
+  font-size: 0.95rem;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 0.25rem 0.9375rem rgba(74,140,42,0.3);
+
+  &:hover {
+    transform: translateY(-0.125rem);
+    box-shadow: 0 0.5rem 1.5625rem rgba(74,140,42,0.4);
+  }
+}
+
+.btn-outline {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: transparent;
+  color: var(--white);
+  padding: 0.8125rem 2rem;
+  border-radius: 3.125rem;
+  font-weight: 600;
+  font-size: 0.95rem;
+  border: 0.125rem solid rgba(255,255,255,0.7);
+  cursor: pointer;
+  transition: all 0.3s ease;
+
+  &:hover {
+    background: rgba(255,255,255,0.15);
+    border-color: var(--white);
+  }
+}

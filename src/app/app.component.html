@@ -1,0 +1,224 @@
+<!-- ===== NAVBAR ===== -->
+<nav class="navbar" [class.scrolled]="scrolled()">
+  <div class="container nav-inner">
+    <a class="nav-logo" (click)="scrollTo('hero')">
+      <img src="assets/logo.png" alt="Santa Lucia Farm Labor Logo">
+    </a>
+    <ul class="nav-links" [class.open]="mobileMenuOpen()">
+      <li><a (click)="scrollTo('about')">About</a></li>
+      <li><a (click)="scrollTo('services')">Services</a></li>
+      <li><a (click)="scrollTo('contact')">Contact</a></li>
+      <li class="nav-cta"><a href="tel:8312629088" class="btn-primary">Call Us</a></li>
+    </ul>
+    <button class="hamburger" (click)="toggleMenu()" [class.open]="mobileMenuOpen()" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="hero">
+  <div class="hero-overlay"></div>
+  <div class="hero-content container">
+    <div class="hero-badge">Greenfield, CA &bull; Serving the Salinas Valley</div>
+    <h1>Rooted in the Land.<br><span>Built on Hard Work.</span></h1>
+    <p>Santa Lucia Farm Labor Inc. connects skilled agricultural workers with farms, vineyards, and growers throughout California's Salinas Valley and Central Coast.</p>
+    <div class="hero-actions">
+      <a (click)="scrollTo('contact')" class="btn-primary">Get Labor Now</a>
+      <a (click)="scrollTo('about')" class="btn-outline">Our Story</a>
+    </div>
+  </div>
+  <div class="hero-scroll-hint">
+    <span></span>
+  </div>
+</section>
+
+<!-- ===== STATS STRIP ===== -->
+<section class="stats-strip">
+  <div class="container stats-grid">
+    <div class="stat-item" *ngFor="let s of stats">
+      <span class="stat-value">{{ s.value }}</span>
+      <span class="stat-label">{{ s.label }}</span>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ABOUT ===== -->
+<section class="about" id="about">
+  <div class="container about-grid">
+    <div class="about-image-wrap">
+      <div class="about-img-bg"></div>
+      <img src="assets/logo.png" alt="Santa Lucia Farm Labor" class="about-logo-large">
+      <div class="about-badge">
+        <span class="badge-icon">&#127807;</span>
+        <span>Trusted by Growers</span>
+      </div>
+    </div>
+    <div class="about-text">
+      <p class="section-label">Our Story</p>
+      <h2 class="section-title">A Legacy of Agricultural Excellence</h2>
+      <p class="about-body">
+        Santa Lucia Farm Labor Inc. was born from a deep respect for the land and the people who work it.
+        Founded in the heart of Greenfield, California &mdash; one of the most productive agricultural regions in the world &mdash;
+        our business was built on a simple promise: provide hardworking, reliable labor to the farms and vineyards
+        that feed and delight people across the country.
+      </p>
+      <p class="about-body">
+        Over the years, we've grown into a trusted name among growers in the Salinas Valley. From the rolling vineyards
+        that produce world-class wines to the vast strawberry and lettuce fields that supply grocery stores nationwide,
+        our crews show up every day ready to work. We take pride in matching the right workers with the right operations,
+        ensuring quality, safety, and efficiency on every farm we serve.
+      </p>
+      <p class="about-body">
+        Our story is still being written &mdash; because every harvest, every crew, and every partnership
+        adds a new chapter to who we are.
+      </p>
+      <a href="tel:8312629088" class="btn-primary">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 10.8 19.79 19.79 0 01.09 2.2 2 2 0 012.08 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+        (831) 262-9088
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SERVICES ===== -->
+<section class="services" id="services">
+  <div class="container">
+    <div class="section-header">
+      <p class="section-label">What We Do</p>
+      <h2 class="section-title">Agricultural Labor Services</h2>
+      <p class="section-subtitle">We provide experienced crews for every phase of the growing season &mdash; from field prep to harvest and everything in between.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card" *ngFor="let s of services">
+        <div class="service-icon">{{ s.icon }}</div>
+        <h3>{{ s.title }}</h3>
+        <p>{{ s.desc }}</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== WHY US ===== -->
+<section class="why-us">
+  <div class="container">
+    <div class="why-inner">
+      <div class="why-text">
+        <p class="section-label" style="color: var(--gold-light)">Why Choose Us</p>
+        <h2 class="section-title" style="color: white">Your Trusted Labor Partner in the Field</h2>
+        <ul class="why-list">
+          <li>
+            <span class="check">&#10003;</span>
+            <div>
+              <strong>Licensed &amp; Compliant</strong>
+              <p>Fully licensed agricultural labor contractor meeting all California state requirements.</p>
+            </div>
+          </li>
+          <li>
+            <span class="check">&#10003;</span>
+            <div>
+              <strong>Reliable Crews</strong>
+              <p>We provide consistent, dependable workers who show up and get the job done right.</p>
+            </div>
+          </li>
+          <li>
+            <span class="check">&#10003;</span>
+            <div>
+              <strong>All Crops &amp; Operations</strong>
+              <p>From grapes and berries to lettuce and row crops &mdash; we have crews for every type of farm.</p>
+            </div>
+          </li>
+          <li>
+            <span class="check">&#10003;</span>
+            <div>
+              <strong>Salinas Valley Expertise</strong>
+              <p>We know the land, the seasons, and the demands of California's Central Coast agriculture.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+      <div class="why-cta-box">
+        <h3>Ready to Hire a Crew?</h3>
+        <p>Contact us today and let's talk about your labor needs for the upcoming season.</p>
+        <a href="tel:8312629088" class="btn-primary">Call (831) 262-9088</a>
+        <a href="https://www.facebook.com/profile.php?id=100082810617926" target="_blank" class="fb-link">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+          Follow us on Facebook
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section class="contact" id="contact">
+  <div class="container">
+    <div class="section-header center">
+      <p class="section-label">Get In Touch</p>
+      <h2 class="section-title">Contact Us</h2>
+      <p class="section-subtitle">Reach out by phone, visit us, or find us on Facebook. We're here to help with your agricultural labor needs.</p>
+    </div>
+    <div class="contact-cards">
+      <div class="contact-card">
+        <div class="contact-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 10.8 19.79 19.79 0 01.09 2.2 2 2 0 012.08 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+        </div>
+        <h3>Phone</h3>
+        <a href="tel:8312629088">(831) 262-9088</a>
+        <p>Call us Mon &ndash; Sat</p>
+      </div>
+      <div class="contact-card">
+        <div class="contact-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        </div>
+        <h3>Address</h3>
+        <a href="https://maps.google.com/?q=614+Walnut+Ave+Greenfield+CA+93927" target="_blank">614 Walnut Ave</a>
+        <p>Greenfield, CA 93927</p>
+      </div>
+      <div class="contact-card">
+        <div class="contact-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+        </div>
+        <h3>Facebook</h3>
+        <a href="https://www.facebook.com/profile.php?id=100082810617926" target="_blank">Santa Lucia Farm Labor</a>
+        <p>Message us anytime</p>
+      </div>
+    </div>
+
+    <div class="map-wrap">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3170.3254980743!2d-121.24535492346535!3d36.31915500000001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x808de41e4b6d5555%3A0xabc123!2s614+Walnut+Ave%2C+Greenfield%2C+CA+93927!5e0!3m2!1sen!2sus!4v1"
+        width="100%"
+        height="380"
+        style="border:0;"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        title="Santa Lucia Farm Labor Location">
+      </iframe>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <img src="assets/logo.png" alt="Santa Lucia Farm Labor">
+      <p>Santa Lucia Farm Labor Inc.<br>Greenfield, CA 93927</p>
+    </div>
+    <div class="footer-links">
+      <a (click)="scrollTo('about')">About</a>
+      <a (click)="scrollTo('services')">Services</a>
+      <a (click)="scrollTo('contact')">Contact</a>
+      <a href="https://www.facebook.com/profile.php?id=100082810617926" target="_blank">Facebook</a>
+    </div>
+    <div class="footer-contact">
+      <a href="tel:8312629088">(831) 262-9088</a>
+      <a href="https://maps.google.com/?q=614+Walnut+Ave+Greenfield+CA+93927" target="_blank">614 Walnut Ave, Greenfield, CA</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; {{ currentYear }} Santa Lucia Farm Labor Inc. All rights reserved.</p>
+  </div>
+</footer>
